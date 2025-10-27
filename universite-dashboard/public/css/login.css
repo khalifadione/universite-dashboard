@@ -1,0 +1,83 @@
+/* Style général */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: url("/image/illustration.png") no-repeat center center;
+    background-size: cover;
+}
+
+
+/* Container du formulaire */
+.login-container {
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Titre */
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* Inputs */
+.login-form input {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* Bouton */
+.login-form button {
+    width: 100%;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Lien inscription */
+.register-link {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+.register-link a {
+    color: #4caf50;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Message d'erreur */
+.error {
+    background-color: #ffe6e6;
+    color: #cc0000;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    text-align: center;
+}
